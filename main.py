@@ -97,7 +97,7 @@ def H(pos,L):
   for m,t in((B,0),(W,1)):
    while m:
     l=m&-m;i=l.bit_length()-1;m^=l;S0+=KV[t][i]if(K>>i)&1 else V[t][i]
-  bg=10000*(2 if(B|W).bit_count()<=10 else 1);nd=0;dp=1
+  bg=12000*(2 if(B|W).bit_count()<=10 else 1);nd=0;dp=1
   while dp<=40:
    try:
     sc=[];al=-1e9
